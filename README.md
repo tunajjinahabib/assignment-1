@@ -1,1 +1,3 @@
-# assignment-1
+void mai() {
+    print("Tunajjina");
+   }
